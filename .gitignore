@@ -1,0 +1,28 @@
+# MATLAB local artifacts
+*.asv
+*.m~
+*.mlx~
+*.slxc
+*.mex*
+*.fig
+
+# Generated outputs
+outputs/
+results/
+figures/generated/
+*.log
+*.tmp
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Local virtual environments or extraction caches
+.venv/
+venv/
+__pycache__/
+mineru_output/
+_site/

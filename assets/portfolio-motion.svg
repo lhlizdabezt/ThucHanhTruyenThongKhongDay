@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Wireless communications MATLAB portfolio visual</title>
+  <desc id="desc">ASCII-safe English visual for wireless communications MATLAB simulations with no connector lines behind text.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="45%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <style>
+      .title { font: 800 34px Segoe UI, Arial, sans-serif; fill: #f8fafc; letter-spacing: 0; }
+      .subtitle { font: 650 19px Segoe UI, Arial, sans-serif; fill: #dbeafe; letter-spacing: 0; }
+      .label { font: 800 15px Segoe UI, Arial, sans-serif; fill: #0f172a; letter-spacing: 0; }
+      .small { font: 700 14px Segoe UI, Arial, sans-serif; fill: #dbeafe; letter-spacing: 0; }
+      .caption { font: 700 16px Segoe UI, Arial, sans-serif; fill: #e2e8f0; letter-spacing: 0; }
+      .panel { fill: rgba(15,23,42,.58); stroke: rgba(255,255,255,.22); stroke-width: 1.2; }
+      .card { animation: pulse 3.8s ease-in-out infinite; transform-origin: center; }
+      .card:nth-child(2) { animation-delay: .25s; }
+      .card:nth-child(3) { animation-delay: .5s; }
+      .card:nth-child(4) { animation-delay: .75s; }
+      .card:nth-child(5) { animation-delay: 1s; }
+      .card:nth-child(6) { animation-delay: 1.25s; }
+      @keyframes pulse { 0%, 100% { opacity: .82; transform: scale(.992); } 50% { opacity: 1; transform: scale(1.012); } }
+    </style>
+  </defs>
+  <rect width="1200" height="420" rx="28" fill="url(#bg)"/>
+  <rect x="40" y="36" width="1120" height="348" rx="24" class="panel"/>
+  <text x="72" y="76" class="title">Wireless Communications Practice</text>
+  <text x="72" y="106" class="subtitle">MATLAB simulations for fading channels, equalizers, OFDM, MIMO, BER, SVD and diversity.</text>
+  <text x="72" y="134" class="subtitle">Academic portfolio evidence for Electronics and Telecommunications Engineering review.</text>
+
+  <g transform="translate(72 180)">
+    <g class="card"><rect x="0" y="0" width="160" height="54" rx="15" fill="#e0f2fe"/><text x="80" y="34" text-anchor="middle" class="label">Path Loss</text></g>
+    <g class="card"><rect x="180" y="0" width="160" height="54" rx="15" fill="#dcfce7"/><text x="260" y="34" text-anchor="middle" class="label">Rayleigh</text></g>
+    <g class="card"><rect x="360" y="0" width="160" height="54" rx="15" fill="#fef9c3"/><text x="440" y="34" text-anchor="middle" class="label">Rician</text></g>
+    <g class="card"><rect x="540" y="0" width="160" height="54" rx="15" fill="#fee2e2"/><text x="620" y="34" text-anchor="middle" class="label">ZF MMSE</text></g>
+    <g class="card"><rect x="720" y="0" width="160" height="54" rx="15" fill="#dbeafe"/><text x="800" y="34" text-anchor="middle" class="label">OFDM</text></g>
+    <g class="card"><rect x="900" y="0" width="160" height="54" rx="15" fill="#ede9fe"/><text x="980" y="34" text-anchor="middle" class="label">MIMO SVD</text></g>
+  </g>
+
+  <g transform="translate(86 268)">
+    <rect x="0" y="0" width="252" height="62" rx="18" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.20)"/>
+    <text x="126" y="25" text-anchor="middle" class="caption">23 MATLAB files</text>
+    <text x="126" y="46" text-anchor="middle" class="small">simulation and helper scripts</text>
+    <rect x="282" y="0" width="252" height="62" rx="18" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.20)"/>
+    <text x="408" y="25" text-anchor="middle" class="caption">10 PDF artifacts</text>
+    <text x="408" y="46" text-anchor="middle" class="small">lectures and test sets</text>
+    <rect x="564" y="0" width="252" height="62" rx="18" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.20)"/>
+    <text x="690" y="25" text-anchor="middle" class="caption">English review</text>
+    <text x="690" y="46" text-anchor="middle" class="small">README, guide, release notes</text>
+    <rect x="846" y="0" width="252" height="62" rx="18" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.20)"/>
+    <text x="972" y="25" text-anchor="middle" class="caption">Release backed</text>
+    <text x="972" y="46" text-anchor="middle" class="small">source snapshot and visual asset</text>
+  </g>
+
+  <rect x="72" y="354" width="1056" height="28" rx="14" fill="rgba(15,23,42,.62)"/>
+  <text x="600" y="373" text-anchor="middle" class="caption">ASCII-safe visual asset - no connector lines - no text overlap - reviewer-ready</text>
+</svg>
