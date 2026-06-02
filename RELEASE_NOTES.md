@@ -1,18 +1,15 @@
-# v1.0.0 - Reviewer-Ready Wireless Communications Practice
+# v1.0.1 - Portfolio SVG Spacing Cleanup
 
 ## Release Scope
 
-This release publishes `ThucHanhTruyenThongKhongDay` as a public English portfolio repository for wireless communications practice. It organizes MATLAB simulations, lectures, exam-preparation PDFs, review documentation, and an ASCII-safe visual asset for GitHub review.
+This patch keeps the wireless communications portfolio visual clean on GitHub by fixing the release-backed metric tile and removing the duplicated static PNG preview from the README surface.
 
 ## What Changed
 
-- Added a complete English README for HR, faculty, seminar, and engineering reviewers.
-- Added `.gitignore` and `.gitattributes` for MATLAB, PDF, SVG, and release hygiene.
-- Added `assets/portfolio-motion.svg` as a line-free visual reviewer card.
-- Added `assets/portfolio-preview.png` as a static raster preview generated from the SVG.
-- Added `docs/REVIEW_GUIDE.md` and `docs/PDF_EVIDENCE_INDEX.md`.
-- Normalized public folder names to English and ASCII: `matlab`, `lectures`, `exams`, and `Lab 01` through `Lab 06`.
-- Cleaned MATLAB comments and plot labels to remove mojibake and keep visible output in English.
+- Resized the four lower metric tiles in `assets/portfolio-motion.svg` so the final `Release backed` tile fits inside the main panel.
+- Shortened the lower SVG captions to prevent overflow at GitHub embed size.
+- Removed the duplicate `assets/portfolio-preview.png` README preview and kept the SVG as the single visual asset.
+- Updated README asset and quality-check wording to match the SVG-only presentation.
 
 ## Technical Scope
 
@@ -29,7 +26,7 @@ This release publishes `ThucHanhTruyenThongKhongDay` as a public English portfol
 
 - README text, tables, captions, and labels are English.
 - SVG text is ASCII-safe and has no moving connector lines behind text.
-- Static PNG preview renders without text overlap.
+- SVG visual renders without text overlap.
 - MATLAB visible plot labels and top-level comments are English.
 - Lecture and exam PDFs are listed in the evidence index.
 - Release assets should include a source archive and the visual SVG.

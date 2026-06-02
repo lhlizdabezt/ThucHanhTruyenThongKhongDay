@@ -7,8 +7,6 @@
 
 ![Wireless communications MATLAB reviewer visual](assets/portfolio-motion.svg)
 
-![Static PNG preview of the wireless communications reviewer visual](assets/portfolio-preview.png)
-
 ## Executive Summary
 
 This repository packages a Wireless Communications practice folder into a public, reviewer-ready engineering portfolio. It contains MATLAB simulations, lecture PDFs, and test-preparation material for radio propagation, fading channels, BPSK BER, channel estimation, equalizers, OFDM, MIMO SVD precoding, transmit antenna selection, selection combining, and Alamouti diversity.
@@ -52,7 +50,7 @@ The public framing is deliberately restrained: this is academic MATLAB and commu
 | `lectures/` | Course PDFs used as study and lab references |
 | `exams/` | Test-preparation PDFs |
 | `docs/` | English review guide and PDF evidence index |
-| `assets/` | ASCII-safe SVG visual asset and static PNG preview with no connector lines behind text |
+| `assets/` | ASCII-safe SVG visual asset with no connector lines behind text |
 
 ## How To Run The MATLAB Simulations
 
@@ -89,7 +87,7 @@ Recommended first review path:
 
 - Public Markdown text, tables, image captions, plot labels, and release notes are written in English (United States).
 - MATLAB comments and plot legends were cleaned to remove mojibake and non-English visible labels.
-- SVG text is ASCII-safe English only, with a static PNG preview included for raster-image review.
+- SVG text is ASCII-safe English only.
 - Visual assets avoid moving dotted paths, curved connector lines, and any text placed behind line graphics.
 - Claims are limited to repository-backed academic evidence.
 
