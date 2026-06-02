@@ -1,15 +1,16 @@
-# v1.0.1 - Portfolio SVG Spacing Cleanup
+# v1.0.2 - Static Preview and Release Status Sync
 
 ## Release Scope
 
-This patch keeps the wireless communications portfolio visual clean on GitHub by fixing the release-backed metric tile and removing the duplicated static PNG preview from the README surface.
+This patch keeps the wireless communications portfolio package aligned with the current public requirement: English reviewer copy, release-backed source, SVG motion evidence, and a static PNG image reference for HR, faculty, seminar, and engineering review.
 
 ## What Changed
 
-- Resized the four lower metric tiles in `assets/portfolio-motion.svg` so the final `Release backed` tile fits inside the main panel.
-- Shortened the lower SVG captions to prevent overflow at GitHub embed size.
-- Removed the duplicate `assets/portfolio-preview.png` README preview and kept the SVG as the single visual asset.
-- Updated README asset and quality-check wording to match the SVG-only presentation.
+- Restored `assets/portfolio-preview.png` as a raster image reference generated from the verified SVG visual.
+- Updated the README release section from stale previous-release wording to the current `v1.0.2` release line.
+- Added a release asset checklist covering the SVG motion visual, PNG preview, and source snapshot.
+- Kept all public README prose, tables, image captions, and labels in US English.
+- Preserved the academic boundary: this is MATLAB wireless-communications coursework and portfolio evidence, not a production radio product.
 
 ## Technical Scope
 
@@ -27,6 +28,7 @@ This patch keeps the wireless communications portfolio visual clean on GitHub by
 - README text, tables, captions, and labels are English.
 - SVG text is ASCII-safe and has no moving connector lines behind text.
 - SVG visual renders without text overlap.
+- Static PNG preview renders from the same SVG without text overlap.
 - MATLAB visible plot labels and top-level comments are English.
 - Lecture and exam PDFs are listed in the evidence index.
-- Release assets should include a source archive and the visual SVG.
+- Release assets should include a source archive, the visual SVG, and the static PNG preview.
