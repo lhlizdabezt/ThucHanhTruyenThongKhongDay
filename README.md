@@ -1,9 +1,7 @@
 # Wireless Communications Practice - MATLAB Simulations
 
-![Status](https://img.shields.io/badge/Status-Reviewer%20Ready-333333?style=for-the-badge)
 ![Language](https://img.shields.io/badge/Language-English%20US-0B3D91?style=for-the-badge)
 ![MATLAB](https://img.shields.io/badge/MATLAB-Wireless%20Comms-D95319?style=for-the-badge)
-![Profile Views](https://komarev.com/ghpvc/?username=lhlizdabezt&label=Profile%20Views&color=0f766e&style=for-the-badge)
 
 ![Wireless communications MATLAB reviewer visual](assets/portfolio-motion.svg)
 
@@ -23,7 +21,7 @@ The public framing is deliberately restrained: this is academic MATLAB and commu
 | Faculty Track | Electronics and Telecommunications Engineering |
 | Repository | [lhlizdabezt/ThucHanhTruyenThongKhongDay](https://github.com/lhlizdabezt/ThucHanhTruyenThongKhongDay) |
 | Portfolio Focus | Wireless communications, MATLAB, fading channels, OFDM, MIMO, BER, equalization |
-| Public Status | English reviewer guide, release-backed source snapshot, visual asset, topics, and contact links |
+| Portfolio scope | English review guide, release-backed source snapshot, visual asset, topics, and contact links |
 
 ## Evidence Map
 
@@ -93,7 +91,7 @@ Recommended first review path:
 
 ## Release, Tags, And Topics
 
-The latest release line is `v1.0.3`, with a source snapshot and SVG motion visual attached. Recommended topics:
+The [2026 portfolio refresh](https://github.com/lhlizdabezt/ThucHanhTruyenThongKhongDay/releases/tag/portfolio-refresh-2026-08-29) contains a source snapshot and the SVG motion visual. Recommended topics:
 
 `wireless-communications`, `matlab`, `telecommunications`, `ofdm`, `mimo`, `ber`, `rayleigh-fading`, `rician-fading`, `equalization`, `signal-processing`, `monte-carlo`, `alamouti`, `svd-precoding`, `hcmus`
 
@@ -102,7 +100,7 @@ Release asset checklist:
 | Asset | Purpose |
 |---|---|
 | `assets/portfolio-motion.svg` | GitHub README motion visual with ASCII-safe English labels |
-| `ThucHanhTruyenThongKhongDay-source-v1.0.3.zip` | Release-backed source snapshot for archive review |
+| `ThucHanhTruyenThongKhongDay-source-portfolio-refresh-2026-08-29.zip` | Release-backed source snapshot for archive review |
 
 ## Contact And Professional Links
 
