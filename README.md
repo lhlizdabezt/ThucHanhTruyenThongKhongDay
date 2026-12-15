@@ -31,19 +31,35 @@ Lab 2 uses 100,000 bits at each of 13 nominal SNR points. The receiver equalizes
 
 Lab 4 uses 64 subcarriers, 48 data positions, four pilots, a 16-sample cyclic prefix, and a two-tap channel. The DFT-refined estimate keeps the first two impulse-response taps after pilot interpolation. The LS curve comes from the script's saved reference values. The perfect-channel-state-information (CSI) curve is analytical.
 
+### MIMO precoding and idle spatial modes
+
+![Two error rates and the fraction of active bit positions across 12 signal-to-noise ratios](assets/plots/lab-05-svd.png)
+
+At 5 dB, the two transmit modes carried 23,330 bits across 40,000 possible bit positions. The receiver made errors on 6.23% of the transmitted bits. Counting a decision on every position, including noise-only positions, raised the measured error fraction to 24.54%. Both numbers describe the same 20,000 simulated channel realizations. The difference comes from the denominator and the extra decisions.
+
+The [Lab 5 guide](docs/REVIEW_GUIDE.md) derives the allocation rule and explains how to reproduce the [12-point comparison](docs/lab-05-svd.csv). The [figure script](scripts/render_svd.py) reads that CSV.
+
 ## Run the simulations
 
 1. Clone the repository and open it in MATLAB with Communications Toolbox available.
 2. Set the selected folder under `matlab/` as the current folder. Keep any local helper scripts in that folder.
 3. Run the script from the laboratory guide. The script opens its result figures and prints or stores its numerical arrays.
-4. To reproduce the two README figures from the repository root, run the following commands.
+4. To reproduce the Lab 2 and Lab 4 figures from the repository root, run the following commands.
 
 ```matlab
 addpath('scripts')
 render_wireless_evidence
 ```
 
-The figure script uses a fixed random seed for the README exports. The underlying course scripts retain their original sampling behavior. See the [review guide](docs/REVIEW_GUIDE.md) for interpretation notes and the [PDF index](docs/PDF_EVIDENCE_INDEX.md) for the lecture and review records.
+The MATLAB figure script uses a fixed seed for the Lab 2 and Lab 4 exports. The [course document index](docs/PDF_EVIDENCE_INDEX.md) lists the related topics.
+
+## Frequently asked questions
+
+**Why is an idle mode different from a bit error?** With no transmit power, the receiver observes only noise on that mode. Counting a guessed symbol there changes the error fraction. Use the active-mode BER when evaluating transmitted bits.
+
+**Can I compare the capacity and bit rates directly?** The capacity expression assumes Gaussian inputs. The bit decisions use binary phase-shift keying. The capacity curve describes a channel bound in bits per second per hertz.
+
+**Why do the curves change between runs?** Each run draws random data, channel coefficients and noise. The saved Lab 5 comparison uses GNU Octave 11.3.0 with seed 2026.
 
 ## Downloads
 
